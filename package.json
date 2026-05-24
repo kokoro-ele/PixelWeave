@@ -1,0 +1,31 @@
+{
+  "name": "particle-text-core",
+  "version": "1.0.0",
+  "description": "A lightweight, framework-agnostic canvas particle typography library.",
+  "main": "./dist/particle-text-core.umd.js",
+  "module": "./dist/particle-text-core.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/particle-text-core.js",
+      "require": "./dist/particle-text-core.umd.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build:lib": "vite build --config vite.config.ts --mode lib && tsc --emitDeclarationOnly -p tsconfig.lib.json",
+    "build:demo": "vite build --config vite.config.ts --mode demo",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build:lib"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": ["canvas", "particle", "typography", "creative-coding", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
