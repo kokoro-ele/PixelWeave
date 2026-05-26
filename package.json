@@ -1,7 +1,7 @@
 {
   "name": "particle-text-core",
   "version": "1.0.0",
-  "description": "A lightweight, framework-agnostic canvas particle typography library.",
+  "description": "Canvas particle text effects — decompose images into colored particles that assemble into interactive typography. Scatter, stream-print & live per-character modes. Zero deps, TypeScript, ESM/UMD.",
   "main": "./dist/particle-text-core.umd.js",
   "module": "./dist/particle-text-core.js",
   "types": "./dist/index.d.ts",
@@ -21,8 +21,32 @@
   "files": [
     "dist"
   ],
-  "keywords": ["canvas", "particle", "typography", "creative-coding", "typescript"],
-  "author": "",
+  "keywords": [
+    "canvas",
+    "particle",
+    "particle-text",
+    "text-effect",
+    "typography",
+    "particle-system",
+    "image-to-text",
+    "creative-coding",
+    "generative-art",
+    "visual-effects",
+    "html5-canvas",
+    "animation",
+    "typescript",
+    "stream-print",
+    "interactive"
+  ],
+  "author": "kokoro-ele",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kokoro-ele/PixelWeave.git"
+  },
+  "homepage": "https://github.com/kokoro-ele/PixelWeave#readme",
+  "bugs": {
+    "url": "https://github.com/kokoro-ele/PixelWeave/issues"
+  },
   "license": "MIT",
   "devDependencies": {
     "typescript": "^5.0.0",

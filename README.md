@@ -1,12 +1,17 @@
 # Particle Text Core
 
+> **EN** · Canvas particle text effects — decompose images into colored particles that assemble into interactive typography. Scatter, stream-print & live per-character rendering. Zero deps · TypeScript · ESM/UMD  
+> **中文** · Canvas 粒子文字特效库 — 将图片拆解为彩色粒子，汇聚成可交互文字动效。支持交互散射、流式印刷、逐字实时渲染。零依赖 · TypeScript · ESM/UMD
+
 [English](#english) | [中文](#中文)
 
 ---
 
 ## 中文
 
-轻量、框架无关的 Canvas 粒子文字库。将图片拆解为彩色粒子，汇聚成可交互的文字动效。
+轻量、框架无关的 Canvas 粒子文字库。将图片像素采样为彩色粒子，再汇聚成可交互的文字动效——适用于创意编程、落地页视觉、照片变文字等场景。
+
+**npm 简介：** Canvas 粒子文字特效库，图片拆解 → 粒子汇聚 → 交互文字。支持散射排斥、流式印刷、逐字实时渲染，兼容中文输入法。
 
 ### 在线演示
 
@@ -150,7 +155,9 @@ npm publish --access public
 
 ## English
 
-A lightweight, framework-agnostic Canvas particle typography library. Decompose an image into colored particles that assemble into interactive text effects.
+A lightweight, framework-agnostic Canvas particle typography library. Sample colors from any image, explode them into particles, and assemble interactive text effects — ideal for creative coding, hero sections, and photo-to-text visuals.
+
+**npm tagline:** Canvas particle text effects — image → particles → interactive typography. Scatter repulsion, stream-print, and live per-character modes with CJK IME support.
 
 ### Live Demo
 
