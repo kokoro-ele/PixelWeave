@@ -1,5 +1,7 @@
 # Particle Text Core
 
+**Live Demo · 在线预览：** https://kokoro-ele.github.io/PixelWeave/
+
 > **EN** · Canvas particle text effects — decompose images into colored particles that assemble into interactive typography.  
 > **中文** · Canvas 粒子文字特效库 — 将图片拆解为彩色粒子，汇聚成可交互文字动效。
 
