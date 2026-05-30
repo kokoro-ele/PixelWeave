@@ -1,6 +1,6 @@
 {
   "name": "particle-text-core",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Canvas particle text effects — decompose images into colored particles that assemble into interactive typography. Scatter, stream-print & live per-character modes. Zero deps, TypeScript, ESM/UMD.",
   "main": "./dist/particle-text-core.umd.js",
   "module": "./dist/particle-text-core.js",
